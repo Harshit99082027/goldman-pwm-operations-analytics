@@ -1,0 +1,21 @@
+{
+  "simulated_lines": 9600,
+  "accounts": 240,
+  "clean_match_pct": 92.3,
+  "breaks": 735,
+  "break_rate_pct": 7.7,
+  "break_value_usd_m": 14.8,
+  "aged_over_5d_breaks": 259,
+  "aged_over_5d_share_pct": 35.2,
+  "aged_over_5d_value_usd_m": 2.6,
+  "top_cause": "Timing difference",
+  "top_cause_share_pct": 25.3,
+  "top_two_causes_share_pct": 45.6,
+  "top_10_accounts_value_share_pct": 28.8,
+  "messy_account_break_rate_pct": 22.6,
+  "other_account_break_rate_pct": 6.5,
+  "scenario_cleared_breaks": 198,
+  "scenario_remaining_breaks": 537,
+  "scenario_break_reduction_pct": 26.9,
+  "scenario_aged_over_5d_remaining": 248
+}

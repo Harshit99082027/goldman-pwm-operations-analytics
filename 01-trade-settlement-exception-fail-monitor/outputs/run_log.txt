@@ -1,0 +1,40 @@
+{
+  "simulated_trades": 12000,
+  "total_value_usd_m": 2076.5,
+  "straight_through_pct": 92.6,
+  "exceptions": 891,
+  "exception_rate_pct": 7.4,
+  "exception_value_usd_m": 157.7,
+  "fails": 392,
+  "fail_rate_pct": 3.27,
+  "fail_value_usd_m": 80.6,
+  "top_two_causes_share_pct": 47.4,
+  "top_cause": "Missing standing settlement instructions",
+  "top_cause_share_pct": 24.2,
+  "manual_email_exception_rate_pct": 13.9,
+  "electronic_exception_rate_pct": 4.9,
+  "alternatives_exception_rate_pct": 14.5,
+  "equity_exception_rate_pct": 7.1,
+  "scenario_prevented_exceptions": 262,
+  "scenario_exception_rate_pct": 5.2,
+  "scenario_fails": 298,
+  "scenario_fail_reduction_pct": 24.0,
+  "scenario_hours_saved": 474.0,
+  "resolution_hours_total": 2443.0
+}
+                         exception_cause  exceptions   value_usd  fails  hours  share_of_exceptions_pct
+Missing standing settlement instructions         216 44472597.37     77 381.09                24.242424
+                         Amount mismatch         206 34264916.66     72 386.99                23.120090
+                        Late affirmation         160 26207241.26     61 318.56                17.957351
+                       Quantity mismatch         145 27402290.52     51 265.92                16.273850
+                       Funding shortfall         107 15644003.49     64 230.55                12.008979
+                   Duplicate instruction          57  9727311.83     23 110.07                 6.397306
+           channel  trades  exception_rate_pct  fail_rate_pct
+        Electronic    8654            4.934135       2.311070
+ Email instruction    1189           16.568545       6.139613
+Manual instruction    2157           12.378303       5.516922
+ asset_class  trades  exception_rate_pct  fail_rate_pct
+Alternatives    1001           14.485514       6.893107
+      Equity    5056            7.100475       3.243671
+Fixed Income    3725            6.630872       2.711409
+ Mutual Fund    2218            6.311993       2.614968

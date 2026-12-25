@@ -1,0 +1,7 @@
+break_cause,breaks,break_value_usd,median_age_days,aged_over_5d,share_of_breaks_pct
+Timing difference,186,10986026.89,2.0,2,25.306122448979593
+Price difference,149,391173.83,4.0,18,20.272108843537413
+Quantity difference,132,2440279.99,7.0,101,17.959183673469386
+Corporate action pending,113,399492.45,8.0,103,15.374149659863946
+Fee or tax difference,78,329873.08999999997,5.0,32,10.612244897959183
+FX rate difference,77,234904.45,3.0,3,10.476190476190476

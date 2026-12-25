@@ -1,0 +1,18 @@
+{
+  "simulated_account_days": 10800,
+  "accounts": 60,
+  "days": 180,
+  "gross_shortfall_rate_pct": 59.6,
+  "net_shortfall_rate_pct": 30.2,
+  "peak_daily_gross_need_usd_m": 9.0,
+  "peak_daily_net_need_usd_m": 5.4,
+  "peak_need_reduction_pct": 39.3,
+  "mean_daily_gross_need_usd_m": 4.0,
+  "mean_daily_net_need_usd_m": 1.8,
+  "mean_need_reduction_pct": 56.1,
+  "forecast_median_abs_pct_error": 29.8,
+  "early_warning_recall_pct": 70.1,
+  "early_warning_precision_pct": 46.4,
+  "test_shortfall_account_days": 1601,
+  "test_flagged_account_days": 2417
+}

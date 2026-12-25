@@ -1,0 +1,33 @@
+{
+  "simulated_lines": 9600,
+  "accounts": 240,
+  "clean_match_pct": 92.3,
+  "breaks": 735,
+  "break_rate_pct": 7.7,
+  "break_value_usd_m": 14.8,
+  "aged_over_5d_breaks": 259,
+  "aged_over_5d_share_pct": 35.2,
+  "aged_over_5d_value_usd_m": 2.6,
+  "top_cause": "Timing difference",
+  "top_cause_share_pct": 25.3,
+  "top_two_causes_share_pct": 45.6,
+  "top_10_accounts_value_share_pct": 28.8,
+  "messy_account_break_rate_pct": 22.6,
+  "other_account_break_rate_pct": 6.5,
+  "scenario_cleared_breaks": 198,
+  "scenario_remaining_breaks": 537,
+  "scenario_break_reduction_pct": 26.9,
+  "scenario_aged_over_5d_remaining": 248
+}
+             break_cause  breaks  break_value_usd  median_age_days  aged_over_5d  share_of_breaks_pct
+       Timing difference     186      10986026.89              2.0             2            25.306122
+        Price difference     149        391173.83              4.0            18            20.272109
+     Quantity difference     132       2440279.99              7.0           101            17.959184
+Corporate action pending     113        399492.45              8.0           103            15.374150
+   Fee or tax difference      78        329873.09              5.0            32            10.612245
+      FX rate difference      77        234904.45              3.0             3            10.476190
+  age_bucket  breaks  break_value_usd
+    0-2 days     203       7491462.54
+    3-5 days     273       4672413.05
+   6-10 days     218       2020510.33
+Over 10 days      41        597364.78
